@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -26,7 +26,7 @@ duckduckgo_search==8.1.1
 fake-useragent==2.2.0
 fastapi==0.136.1
 fastuuid==0.14.0
-filelock==3.29.0
+filelock==4.3.0
 frozenlist==1.8.0
 fsspec==2026.3.0
 google-adk==1.32.0
