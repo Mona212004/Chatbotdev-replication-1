@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -130,7 +130,7 @@ pyasn1==0.6.3
 pyasn1_modules==0.4.2
 pycparser==3.0
 pydantic==2.12.5
-pydantic-settings==2.14.0
+pydantic-settings==2.14.2
 pydantic_core==2.41.5
 pydub==0.25.1
 Pygments==2.20.0
