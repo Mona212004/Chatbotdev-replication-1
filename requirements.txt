@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -126,7 +126,7 @@ proto-plus==1.27.2
 protobuf==5.29.6
 psycopg2-binary==2.9.12
 pyarrow==24.0.0
-pyasn1==0.6.3
+pyasn1==0.6.5
 pyasn1_modules==0.4.2
 pycparser==3.0
 pydantic==2.12.5
