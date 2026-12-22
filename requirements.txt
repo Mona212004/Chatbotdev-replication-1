@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -28,7 +28,7 @@ fastapi==0.136.1
 fastuuid==0.14.0
 filelock==3.29.0
 frozenlist==1.8.0
-fsspec==2026.3.0
+fsspec==2026.6.0
 google-adk==1.32.0
 google-ai-generativelanguage==0.6.15
 google-api-core
