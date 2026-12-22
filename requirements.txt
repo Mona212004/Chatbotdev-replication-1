@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -134,7 +134,7 @@ pydantic-settings==2.14.0
 pydantic_core==2.41.5
 pydub==0.25.1
 Pygments==2.20.0
-PyJWT==2.12.1
+PyJWT==2.15.0
 pyOpenSSL==26.2.0
 pyparsing==3.3.2
 python-dateutil==2.9.0.post0
