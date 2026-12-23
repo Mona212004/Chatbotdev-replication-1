@@ -1,4 +1,4 @@
-﻿about-time==4.2.1
+about-time==4.2.1
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0
@@ -138,7 +138,7 @@ PyJWT==2.12.1
 pyOpenSSL==26.2.0
 pyparsing==3.3.2
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 python-multipart==0.0.27
 pytz==2026.2
 PyYAML==6.0.3
